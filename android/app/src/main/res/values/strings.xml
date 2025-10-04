@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">T6V Gaming</string>
+    <string name="title_activity_main">T6V Gaming</string>
+    <string name="package_name">com.t6vgaming.androidtv</string>
+    <string name="custom_url_scheme">com.t6vgaming.androidtv</string>
+</resources>
